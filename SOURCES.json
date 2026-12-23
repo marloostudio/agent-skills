@@ -1,0 +1,51 @@
+{
+  "installed": "2026-12-16",
+  "sources": [
+    {
+      "repo": "https://github.com/nutlope/hallmark",
+      "revision": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "path": "https://github.com/nutlope/hallmark/tree/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/skills/hallmark",
+      "license": "MIT",
+      "distribution": "upstream"
+    },
+    {
+      "repo": "https://github.com/meta/astryx",
+      "revision": "647659cf152027a28d158d29090e9d8e2bd33dad",
+      "path": "skills/astryx",
+      "license": "MIT",
+      "distribution": "bundled"
+    },
+    {
+      "repo": "https://github.com/lucasmarkes/hairline",
+      "revision": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
+      "path": "skills/hairline-create",
+      "license": "MIT",
+      "distribution": "bundled"
+    },
+    {
+      "repo": "https://github.com/lucasmarkes/hairline",
+      "revision": "034f4bf9902c6adcf3cf39d82f85e6010cb4e094",
+      "path": "skills/hairline-adopt",
+      "license": "MIT",
+      "distribution": "bundled"
+    },
+    {
+      "repo": "https://github.com/heydamir/unslop",
+      "revision": "896748a3220f50b16070b065941d9abba9e9b4f3",
+      "path": "https://github.com/heydamir/unslop/tree/896748a3220f50b16070b065941d9abba9e9b4f3/skills/unslop",
+      "license": "CC-BY-4.0",
+      "distribution": "upstream"
+    },
+    {
+      "repo": "https://github.com/serafimcloud/21st",
+      "revision": "b96d84dcf748d5e56f2f72f2bab9a4f7f33574cf",
+      "path": "skills/21st",
+      "license": "MIT",
+      "integration": "skills/21st",
+      "distribution": "bundled"
+    }
+  ],
+  "local_overlays": {
+    "astryx": "Trigger narrowed; runtime discovery and installation permission clarified for portability."
+  }
+}

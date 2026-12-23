@@ -1,0 +1,4 @@
+interface:
+  display_name: "21st Component Discovery"
+  short_description: "Find and evaluate compatible 21st.dev components"
+  default_prompt: "Use $21st to find and evaluate suitable component references for this interface."

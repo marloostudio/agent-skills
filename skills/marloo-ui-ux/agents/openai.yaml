@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marloo UI/UX"
+  short_description: "Improve page UX, visual design and responsive behavior"
+  default_prompt: "Use $marloo-ui-ux to review and improve the specified page or section, verify responsive behavior in Chrome, and record needed review evidence or tickets in Marloo Portal."

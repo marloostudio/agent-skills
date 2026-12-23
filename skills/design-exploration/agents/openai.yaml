@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Exploration"
+  short_description: "Explore and compare useful new design directions"
+  default_prompt: "Use $design-exploration to explore this interface, compare meaningful design directions, and explain justified brand departures."
