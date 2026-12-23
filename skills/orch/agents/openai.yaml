@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orchestration Supervisor"
+  short_description: "Route agents, supervise work and preserve context"
+  default_prompt: "Use $orch to supervise this task, select suitable agents and effort, verify results, and maintain a concise handoff."
